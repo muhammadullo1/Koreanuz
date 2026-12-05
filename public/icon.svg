@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#0369a1" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <rect x="16" y="16" width="480" height="480" rx="98" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="4" />
+
+  <!-- Stylized geometric Hangul syllable: 한 -->
+  <!-- ㅎ (top bar + dot + circle) -->
+  <line x1="176" y1="126" x2="176" y2="146" stroke="#ffffff" stroke-width="28" stroke-linecap="round" />
+  <line x1="112" y1="168" x2="240" y2="168" stroke="#ffffff" stroke-width="26" stroke-linecap="round" />
+  <circle cx="176" cy="242" r="44" fill="none" stroke="#ffffff" stroke-width="26" />
+
+  <!-- ㅏ (vertical + horizontal right tick) -->
+  <line x1="304" y1="118" x2="304" y2="300" stroke="#ffffff" stroke-width="28" stroke-linecap="round" />
+  <line x1="304" y1="208" x2="366" y2="208" stroke="#bae6fd" stroke-width="28" stroke-linecap="round" />
+
+  <!-- ㄴ (bottom patchim) -->
+  <path d="M 152 324 L 152 386 Q 152 396 162 396 L 360 396" fill="none" stroke="#ffffff" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
